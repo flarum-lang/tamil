@@ -1,29 +1,20 @@
 {
 	"name": "flarum-lang/tamil",
+	"description": "Tamil Language Pack for Flarum",
 	"type": "flarum-extension",
-	"description": "Tamil language pack for Flarum.",
-	"homepage": "https://github.com/flarum-lang/tamil",
 	"keywords": [
-		"locale",
-		"flarum",
-		"tamil-flarum"
+		"flarum-locale"
 	],
+	"homepage": "https://github.com/flarum-lang/tamil",
 	"license": "MIT",
-	"authors": [
-		{
-			"name": "Arun Kumar",
-			"homepage": "https://discuss.flarum.org/d/27775-tamil-language-pack"
-		}
-	],
 	"support": {
 		"issues": "https://github.com/flarum-lang/tamil/issues",
-		"source": "https://github.com/flarum-lang/tamil/"
+		"forum": "https://discuss.flarum.org/d/27775",
+		"source": "https://github.com/flarum-lang/tamil"
 	},
 	"require": {
 		"flarum/core": "^1.3"
 	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"extra": {
 		"branch-alias": {
 			"dev-main": "1.x-dev"
